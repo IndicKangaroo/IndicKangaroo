@@ -1,7 +1,1 @@
-- hi, i am Kushagra Verma
-- im mostly intrested in low-level programming, but i like computers in general
-- im currently learning rust, c and python
-- Im looking to collaborate on games lol
-- How to reach me ...  (dont im scared >.<)
-- pronouns: he becuase ill never be him
-- Fun fact: i eat 8 spiders every year
+
